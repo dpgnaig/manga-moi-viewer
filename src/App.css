@@ -1,0 +1,248 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Manga Card Styles */
+/* Manga Card Styles */
+.manga-card {
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.manga-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.manga-card .ant-card-cover {
+  overflow: hidden;
+}
+
+.manga-card .ant-card-cover img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.manga-card:hover .ant-card-cover img {
+  transform: scale(1.05);
+}
+
+.manga-card .ant-card-body {
+  padding: 12px;
+  background: #fff;
+}
+
+.manga-card h4 {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #333;
+  margin: 4px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.manga-card p {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Search Section Styles */
+.search-section {
+  padding: 16px;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.search-section .ant-typography-h2 {
+  margin-bottom: 16px;
+  color: #1890ff;
+  text-align: center;
+}
+
+.search-input-group {
+  margin-bottom: 24px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.search-input-group .ant-input {
+  border-radius: 6px 0 0 6px;
+  border-right: none;
+}
+
+.search-input-group .ant-btn {
+  border-radius: 0 6px 6px 0;
+  height: 32px;
+}
+
+/* List Grid Responsive Styles */
+.manga-list .ant-list-grid .ant-col {
+  margin-bottom: 16px;
+}
+
+.manga-list .ant-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.manga-list .ant-list-grid {
+  width: 100%;
+}
+
+.manga-list .ant-list-grid .ant-row {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* Force proper grid sizing */
+.manga-list .ant-list-grid .ant-col {
+  max-width: 20%; /* 5 columns = 20% each */
+  flex: 0 0 20%;
+}
+
+@media (max-width: 1200px) {
+  .manga-list .ant-list-grid .ant-col {
+    max-width: 33.333%; /* 3 columns */
+    flex: 0 0 33.333%;
+  }
+}
+
+@media (max-width: 768px) {
+  .manga-list .ant-list-grid .ant-col {
+    max-width: 50%; /* 2 columns */
+    flex: 0 0 50%;
+  }
+}
+
+@media (max-width: 480px) {
+  .manga-list .ant-list-grid .ant-col {
+    max-width: 100%; /* 1 column */
+    flex: 0 0 100%;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .manga-card .ant-card-cover img {
+    height: 220px;
+  }
+  
+  .manga-card h4 {
+    font-size: 13px;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+    line-height: 1.3;
+    max-height: 32px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .search-section {
+    padding: 8px;
+  }
+  
+  .search-input-group {
+    margin-bottom: 16px;
+  }
+  
+  .manga-card {
+    margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .manga-card .ant-card-cover img {
+    height: 200px;
+  }
+  
+  .manga-card .ant-card-body {
+    padding: 8px;
+  }
+  
+  .manga-card h4 {
+    font-size: 12px;
+    line-height: 1.2;
+    max-height: 28px;
+    -webkit-line-clamp: 2;
+  }
+  
+  .manga-card p {
+    font-size: 11px;
+  }
+  
+  .search-section {
+    padding: 4px;
+  }
+  
+  .search-section .ant-typography-h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+  
+  .search-input-group .ant-input {
+    font-size: 14px;
+  }
+  
+  .search-input-group .ant-btn {
+    font-size: 14px;
+  }
+}
+
+
+.manga-duration-card:hover {
+  background-color: #b62222;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+  cursor: pointer;
+}
